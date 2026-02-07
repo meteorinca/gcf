@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GCF & LCM Practice</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>GCF &amp; LCM Practice</h1>
+      <button class="menuBtn" id="menuBtn" aria-label="Open help menu">☰ Menu</button>
+    </header>
+
+    <section class="intro">
+      <p><strong>GCF</strong> is the biggest number that divides both numbers.</p>
+      <p><strong>LCM</strong> is the smallest number both numbers can multiply to make.</p>
+      <p class="tip">Tip: Use factors or prime factors. Check your answers when you’re done.</p>
+    </section>
+
+    <section class="controls">
+      <div class="control-left">
+        <label for="count">Problems</label>
+        <select id="count">
+          <option>6</option>
+          <option selected>10</option>
+          <option>12</option>
+          <option>15</option>
+        </select>
+
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty">
+          <option value="easy" selected>Easy</option>
+          <option value="medium">Medium</option>
+        </select>
+      </div>
+
+      <div class="control-right">
+        <button class="btn btn-new" id="btnNew">New Set</button>
+        <button class="btn btn-check" id="btnCheck">Check Answers</button>
+      </div>
+    </section>
+
+    <div id="quiz"></div>
+
+    <div class="feedback" id="globalFeedback"></div>
+  </div>
+
+  <aside class="sideMenu" id="sideMenu" aria-hidden="true">
+    <div class="menuHeader">
+      <div class="menuTitle">More Help</div>
+      <button class="menuClose" id="menuClose" aria-label="Close menu">✕</button>
+    </div>
+
+    <div class="menuSection">
+      <h3>Quick Steps (GCF)</h3>
+      <ol>
+        <li>List factors of each number.</li>
+        <li>Circle the biggest one they share.</li>
+      </ol>
+    </div>
+
+    <div class="menuSection">
+      <h3>Quick Steps (LCM)</h3>
+      <ol>
+        <li>List multiples of each number.</li>
+        <li>Find the first one they both hit.</li>
+      </ol>
+    </div>
+
+    <div class="menuSection">
+      <h3>Sample</h3>
+      <img src="sample.png" alt="Sample worked example" />
+    </div>
+
+    <div class="menuSection">
+      <h3>Hints</h3>
+      <img src="hints.png" alt="Hint guide" />
+    </div>
+  </aside>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
